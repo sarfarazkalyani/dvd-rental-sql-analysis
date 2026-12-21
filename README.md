@@ -22,10 +22,11 @@ The project contains **30 practical requirements across four SQL scripts**, prog
 
 ```text
 dvd-rental-sql-analysis/
-├── 01_fundamentals.sql
-├── 02_intermediate.sql
-├── 03_database_validation.sql
-├── 04_database_operations.sql
+├── sql/
+│   ├── 01_fundamentals.sql
+│   ├── 02_intermediate.sql
+│   ├── 03_database_validation.sql
+│   └── 04_database_operations.sql
 └── README.md
 ```
 
@@ -33,10 +34,10 @@ dvd-rental-sql-analysis/
 
 | Script | Requirements | Focus |
 | --- | --- | --- |
-| [01_fundamentals.sql](01_fundamentals.sql) | 1–6 | Filtering, sorting, distinct values and aggregate functions |
-| [02_intermediate.sql](02_intermediate.sql) | 7–15 | Business analysis, joins, CTEs, subqueries and window functions |
-| [03_database_validation.sql](03_database_validation.sql) | 16–20 | Data quality and integrity checks |
-| [04_database_operations.sql](04_database_operations.sql) | 21–30 | DDL, DML, DCL, TCL and DQL |
+| [01_fundamentals.sql](sql/01_fundamentals.sql) | 1–6 | Filtering, sorting, distinct values and aggregate functions |
+| [02_intermediate.sql](sql/02_intermediate.sql) | 7–15 | Business analysis, joins, CTEs, subqueries and window functions |
+| [03_database_validation.sql](sql/03_database_validation.sql) | 16–20 | Data quality and integrity checks |
+| [04_database_operations.sql](sql/04_database_operations.sql) | 21–30 | DDL, DML, DCL, TCL and DQL |
 
 ### 1. SQL fundamentals
 
